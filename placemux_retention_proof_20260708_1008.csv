@@ -1,0 +1,14 @@
+college_id,college_name,students_registered,applications,placements,placement_rate_pct,placement_value_inr,days_since_last_event,status
+CLG001,Altrodav Institute of Technology,17,14,3,17.6,72919,-4.0,✅ active
+CLG002,Rampur Govt. Engineering College,211,26,6,2.8,171417,-6.0,✅ active
+CLG003,Shimla Hills College of Commerce,40,31,10,25.0,247340,-9.0,✅ active
+CLG004,Kangra Polytechnic,18,11,4,22.2,69399,-1.0,✅ active
+CLG005,Solan School of Business,25,19,3,12.0,107678,-4.0,✅ active
+CLG006,Mandi College of Arts & Science,48,33,10,20.8,201260,-7.0,✅ active
+CLG007,Bilaspur Institute of Management,55,42,13,23.6,321994,-2.0,✅ active
+CLG008,Una Technical College,51,34,15,29.4,232504,-4.0,✅ active
+CLG009,Chamba Degree College,32,25,5,15.6,114915,-3.0,✅ active
+CLG010,Kullu College of Engineering,47,39,8,17.0,259780,-9.0,✅ active
+CLG011,Sirmaur Institute of Computer Studies,36,25,8,22.2,227510,-7.0,✅ active
+CLG012,Hamirpur Govt. College,36,23,7,19.4,142851,-6.0,✅ active
+CLG014,Dharamshala Institute of Technology,40,27,10,25.0,265805,-4.0,✅ active
